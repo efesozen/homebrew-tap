@@ -1,27 +1,27 @@
 class Codebale < Formula
   desc "Pack a codebase into one prompt-ready file"
   homepage "https://github.com/efesozen/codebale"
-  version "0.1.0"
+  version "0.2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/efesozen/codebale/releases/download/v0.1.0/codebale-0.1.0-aarch64-macos.tar.gz"
-      sha256 "5a059599361ee88e96b6df8137e7291957226943dea2866a5b6e88e4d1ad3d9c"
+      url "https://github.com/efesozen/codebale/releases/download/v0.2.0/codebale-0.2.0-aarch64-macos.tar.gz"
+      sha256 "7ac9ae1abc12438a66cf3bb3803fc9899dd54305aacc84eb35e7e21269b98e5f"
     end
     on_intel do
-      url "https://github.com/efesozen/codebale/releases/download/v0.1.0/codebale-0.1.0-x86_64-macos.tar.gz"
-      sha256 "db041245f8d07216bded8d94f3e7f004869d61dde205416f51f9a64fc679b1b5"
+      url "https://github.com/efesozen/codebale/releases/download/v0.2.0/codebale-0.2.0-x86_64-macos.tar.gz"
+      sha256 "757b357e5f0e3174924130b3b2543f0ff841f6eaed93c938c4fa654a107e9865"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/efesozen/codebale/releases/download/v0.1.0/codebale-0.1.0-aarch64-linux.tar.gz"
-      sha256 "7e2ce3bb60c5ddcf933b9b0da3cbf7880cb09fc23377a6dcc349b8fd7bdf9ed4"
+      url "https://github.com/efesozen/codebale/releases/download/v0.2.0/codebale-0.2.0-aarch64-linux.tar.gz"
+      sha256 "c4cdf26d8113caf75c1ef091cc6ddb9e1fd90ec31f8b0aa1daf3b34b8ad85047"
     end
     on_intel do
-      url "https://github.com/efesozen/codebale/releases/download/v0.1.0/codebale-0.1.0-x86_64-linux.tar.gz"
-      sha256 "53e603d5f8fff5505e225696729219a4f76e39a3b7df380f355cfa62fa7b33e0"
+      url "https://github.com/efesozen/codebale/releases/download/v0.2.0/codebale-0.2.0-x86_64-linux.tar.gz"
+      sha256 "33f1843391c2866195b07f6ae10e25a9fce3402151071bce5eb2b459de87d005"
     end
   end
 
